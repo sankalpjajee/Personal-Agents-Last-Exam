@@ -4,7 +4,7 @@
 
 Automatically synchronized from proposal PRs, their proposal files, reviews and maintainer labels. All times are UTC. Closed and merged proposals remain listed.
 
-[🏗️ Environment template](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/blob/main/proposals/templates/environment-proposal.md) · [🧪 Task template](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/blob/main/proposals/templates/task-proposal.md) · [📖 Submission guide](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/blob/main/CONTRIBUTING.md#start-with-a-proposal)
+[🏗️ Environment template](https://github.com/sankalpjajee/pale-fork/blob/main/proposals/templates/environment-proposal.md) · [🧪 Task template](https://github.com/sankalpjajee/pale-fork/blob/main/proposals/templates/task-proposal.md) · [📖 Submission guide](https://github.com/sankalpjajee/pale-fork/blob/main/CONTRIBUTING.md#start-with-a-proposal)
 
 ## Reviewer distribution
 
@@ -12,16 +12,16 @@ Automatically synchronized from proposal PRs, their proposal files, reviews and 
 
 | Track | Reviewer | Pending review requests |
 | :--- | :--- | ---: |
-| Environment | [skyve2012](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 0 |
-| Environment | [Jasonya](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 0 |
-| Environment | [Chenngzz](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 0 |
-| Task | [TianyuCodings](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 0 |
-| Task | [Yeechin-is-here](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 0 |
-| Task | [haolun-wu](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 0 |
+| Environment | [skyve2012](https://github.com/sankalpjajee/pale-fork/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Askyve2012) | 0 |
+| Environment | [Jasonya](https://github.com/sankalpjajee/pale-fork/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AJasonya) | 0 |
+| Environment | [Chenngzz](https://github.com/sankalpjajee/pale-fork/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AChenngzz) | 0 |
+| Task | [TianyuCodings](https://github.com/sankalpjajee/pale-fork/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3ATianyuCodings) | 0 |
+| Task | [Yeechin-is-here](https://github.com/sankalpjajee/pale-fork/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3AYeechin-is-here) | 0 |
+| Task | [haolun-wu](https://github.com/sankalpjajee/pale-fork/pulls?q=is%3Apr%20is%3Aopen%20review-requested%3Ahaolun-wu) | 0 |
 
 Counts show pending requests, not accepted contributions or lifetime review totals. Submitted reviews leave the pending queue; multiple reviewers on one PR count separately.
 
-New proposals follow the [domain and author routing policy](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/blob/main/docs/review/reviewer-routing.md). Drafts wait for Ready for review, and existing manual assignments are preserved.
+New proposals follow the [domain and author routing policy](https://github.com/sankalpjajee/pale-fork/blob/main/docs/review/reviewer-routing.md). Drafts wait for Ready for review, and existing manual assignments are preserved.
 
 ## 🏗️ Environment Track
 
@@ -48,4 +48,4 @@ No proposals submitted yet.
 - Review results and maintainer stage labels are synchronized separately. Only a merged PR is Accepted. Closing without merging is Closed; plan approval keeps the PR open.
 - Environment v1 is due 14 calendar days after the first plan approval. Submission is subject to review; it is not acceptance. Only a maintainer can record a deadline extension with a reason.
 
-[How to submit and track a proposal](https://github.com/sankalpjajee/Personal-Agents-Last-Exam/blob/main/proposals/README.md)
+[How to submit and track a proposal](https://github.com/sankalpjajee/pale-fork/blob/main/proposals/README.md)
